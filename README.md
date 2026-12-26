@@ -1,5 +1,11 @@
 # GitHub Training Kit
 
+## For beginners
+
+This repository contains free learning materials for Git and GitHub.
+You can use the materials to practice core commands and workflows.
+The cheat sheets and guides are designed for easy self-study.
+
 Open source courseware from the GitHub Professional Services team.
 
 ## We ❤️ contributors like you

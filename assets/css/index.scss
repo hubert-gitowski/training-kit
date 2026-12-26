@@ -152,3 +152,28 @@ details.flash {
   height: 64px;
   path { fill: currentColor !important; }
 }
+
+.back-to-top {
+  position: fixed;
+  right: $spacer-3;
+  bottom: $spacer-3;
+  z-index: 100;
+  display: none;
+  padding: $spacer-1 $spacer-2;
+  border: 1px solid var(--color-border-default);
+  border-radius: $border-radius;
+  background: var(--color-canvas-default);
+  color: var(--color-fg-default);
+  font-size: $font-size-small;
+  cursor: pointer;
+  box-shadow: var(--color-shadow-small);
+
+  &.is-visible {
+    display: block;
+  }
+
+  &:hover,
+  &:focus {
+    background: var(--color-neutral-subtle);
+  }
+}
